@@ -22,7 +22,7 @@
     "@tanstack/react-query-devtools": "^5.108.4",
     "@tanstack/react-router": "^1.170.46",
     "@tanstack/react-router-devtools": "^1.167.4",
-    "@tanstack/router-plugin": "^1.169.0",
+    "@tanstack/router-plugin": "^1.170.0",
     "@types/filesystem": "^0.0.36",
     "@types/tailwindcss": "^3.1.0",
     "dotenv": "^16.5.0",
